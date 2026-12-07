@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=ra-input-markdown)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=ra-input-markdown)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=ra-input-markdown)
 [![npm](https://malura.de/badge/npm/ra-input-markdown.svg)](https://www.npmjs.com/package/ra-input-markdown)
 <!-- links:end -->
 
@@ -25,6 +26,8 @@ yarn add ra-input-markdown
 ```
 
 `react-admin` (>= 5), `react` (>= 18), `react-dom` and `@mui/material` are peer dependencies; you already have them in a react-admin project.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=ra-input-markdown).
 
 ## Usage
 
