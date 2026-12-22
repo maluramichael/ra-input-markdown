@@ -50,7 +50,7 @@
     "@testing-library/user-event": "^14.5.2",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "jsdom": "^25.0.0",
+    "jsdom": "^31.3.0",
     "react": "^19.0.0",
     "react-admin": "^5.0.0",
     "react-dom": "^19.0.0",
